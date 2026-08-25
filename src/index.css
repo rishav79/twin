@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-telemetry-bg text-telemetry-text font-sans antialiased selection:bg-cyan-900 selection:text-white min-h-screen overflow-x-hidden;
+  }
+}
+
+/* Clinical Telemetry Glow & Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0E1420;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E2B3E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Pulsing indicators */
+.pulse-red {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.6);
+}
+
+.pulse-amber {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.5);
+}
+
+.pulse-emerald {
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+/* Medical Readout Font Class */
+.vital-val {
+  font-family: 'JetBrains Mono', 'Roboto Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
